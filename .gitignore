@@ -21,7 +21,7 @@ venv/
 .history
 .ionide
 
-# Keys
+# Folders
 keys/
-*.pem
-*.key
+evaluate/charts/
+evaluate/results/

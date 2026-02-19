@@ -1,0 +1,21 @@
+{
+  "mode": "demo", 
+  "comment": "'demo' or 'evaluation'",
+
+  "network": {
+    "host": "127.0.0.1",
+    "port": 5000
+  },
+
+  "crypto": {
+    "use_encrypt": true
+  },
+
+  "paths": {
+    "key_dir": "keys",
+    "public_key": "keys/public.json",
+    "private_key": "keys/private.json",
+    "output_eval": "evaluate/results",
+    "output_charts": "evaluate/charts"
+  }
+}
